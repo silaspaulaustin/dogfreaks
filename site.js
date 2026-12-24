@@ -3,7 +3,7 @@
   "use strict";
 
   // The inbox that newsletter sign-ups and contact messages go to.
-  var SITE_EMAIL = "dogquestions@thedogfreaks.com";
+  var SITE_EMAIL = "office@silaseromosele.com";
 
   var doc = document.documentElement;
   doc.classList.remove("no-js");
