@@ -1,0 +1,16 @@
+# Kept on this computer only, not published
+_backup-before-redesign/
+Dogfreakws/
+chapter05/
+
+# Original full-size photos (the site uses the smaller web copies)
+pictures/German shapard.jpg
+pictures/mackie.jpg
+pictures/chihuahua.jpg
+pictures/Busterthedog.jpeg
+pictures/bulldog.jfif
+
+# System files
+desktop.ini
+Thumbs.db
+.DS_Store

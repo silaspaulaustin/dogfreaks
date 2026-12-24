@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact us — The Dog Freaks</title>
+  <meta name="description" content="Questions, story ideas or a dog with something to say? Get in touch with The Dog Freaks.">
+  <meta name="theme-color" content="#faf6ef">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🐾</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,500&family=Inter:wght@400;500;600&display=swap">
+  <link rel="stylesheet" href="dog_styles.css">
+  <script src="site.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><ellipse cx="5.5" cy="9.5" rx="2.1" ry="2.7"/><ellipse cx="9.6" cy="5.6" rx="2.1" ry="2.7"/><ellipse cx="14.4" cy="5.6" rx="2.1" ry="2.7"/><ellipse cx="18.5" cy="9.5" rx="2.1" ry="2.7"/><path d="M12 11.2c-3 0-6.3 4.2-6.3 6.8 0 1.7 1.3 2.6 3 2.6 1.3 0 2.1-.7 3.3-.7s2 .7 3.3.7c1.7 0 3-.9 3-2.6 0-2.6-3.3-6.8-6.3-6.8z"/></svg>
+        The Dog Freaks
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu"><span></span></button>
+      <nav class="site-nav" id="site-nav" aria-label="Main">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="index.html#stories">Stories</a></li>
+          <li><a href="aboutus.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="wrap page-hero-grid no-media">
+        <div>
+          <span class="eyebrow">Contact us</span>
+          <h1>Got a question? Sit. Stay. Write to us.</h1>
+          <p class="lede">Questions, story ideas, or a dog with something to say. We read every message.</p>
+        </div>
+      </div>
+    </section>
+
+    <div class="wrap contact-grid">
+      <form class="panel" data-contact action="mailto:dogquestions@thedogfreaks.com" method="post" enctype="text/plain" novalidate>
+        <div class="field">
+          <label for="c-name">Your name</label>
+          <input type="text" id="c-name" name="name" autocomplete="name" required>
+        </div>
+        <div class="field">
+          <label for="c-email">Email</label>
+          <input type="email" id="c-email" name="email" autocomplete="email" required>
+          <span class="hint">So we can write back. We never share it.</span>
+        </div>
+        <div class="field">
+          <label for="c-topic">What's it about?</label>
+          <select id="c-topic" name="topic">
+            <option>A question for the pack</option>
+            <option>My dog has a story</option>
+            <option>Events</option>
+            <option>Something else</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="c-message">Message</label>
+          <textarea id="c-message" name="message" required></textarea>
+        </div>
+        <button class="btn" type="submit">Send message <span class="arrow" aria-hidden="true">→</span></button>
+        <p class="form-note" role="status" aria-live="polite"></p>
+      </form>
+
+      <aside class="sidebar" style="position:static" aria-label="Other ways to reach us">
+        <div class="panel panel-tint">
+          <h3>Other ways to reach us</h3>
+          <ul class="contact-list">
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg><span><strong>Email</strong><br><a href="mailto:dogquestions@thedogfreaks.com">dogquestions@thedogfreaks.com</a></span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg><span><strong>Reply time</strong><br>Usually within two days. Longer if there's a squirrel involved.</span></li>
+          </ul>
+        </div>
+        <div class="panel">
+          <h3>Worried about your dog's health?</h3>
+          <p style="margin:0">We're a pack of storytellers, not vets. For anything urgent, please call your vet or an emergency animal clinic right away.</p>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p>© <span data-year>2026</span> The Dog Freaks. Written by dogs, typed by humans.</p>
+      <nav aria-label="Footer">
+        <ul>
+          <li><a href="aboutus.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="PPolicy.html">Privacy Policy</a></li>
+        </ul>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>
